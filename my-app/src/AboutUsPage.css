@@ -1,0 +1,156 @@
+/* About Us Page Styling */
+.about-us-page {
+    padding: 5rem 3rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #f9fafb, #e2e8f0); /* Soft gradient for depth */
+}
+
+/* Heading Styling */
+.about-us-page h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    color: #1e40af;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 1rem;
+    width: 60%;
+    margin: 0 auto;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+/* Hover & Focus Effects */
+.about-us-page h1:hover,
+.about-us-page h1:focus {
+    transform: scale(1.05);
+    color: #2563eb;
+}
+
+/* Paragraph Styling */
+.about-us-page p {
+    font-size: 1.2rem;
+    color: #374151;
+    line-height: 1.8;
+    margin: 1.5rem 0;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: justify;
+    padding: 0 2rem;
+}
+
+/* Hover Effect for Paragraph (Subtle opacity change) */
+.about-us-page p:hover {
+    opacity: 0.9;
+}
+
+/* Image Container */
+.image-container {
+    margin: 2.5rem 0;
+    max-width: 800px;
+    width: 100%;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+}
+
+/* Hover & Focus Effects for Image */
+.image-container img:hover,
+.image-container img:focus {
+    transform: scale(1.03);
+    filter: brightness(105%);
+}
+
+/* Call-to-Action Section */
+.cta-section {
+    background: #1e40af;
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Hover & Focus Effects for CTA */
+.cta-section:hover,
+.cta-section:focus {
+    transform: scale(1.02);
+    background: #2563eb;
+}
+
+/* CTA List */
+.cta-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cta-section li {
+    font-size: 1.1rem;
+    margin: 0.8rem 0;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Hover & Focus Effect for List Items */
+.cta-section li:hover,
+.cta-section li:focus {
+    color: #facc15; /* Soft yellow for contrast */
+}
+
+/* Footer Styling */
+footer {
+    background-color: #1e40af;
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Footer Hover Effect */
+footer:hover {
+    background-color: #2563eb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-us-page h1 {
+        font-size: 2.5rem;
+        width: 80%;
+    }
+
+    .about-us-page p {
+        font-size: 1.1rem;
+        padding: 0 1.5rem;
+    }
+
+    .image-container img {
+        border-radius: 15px;
+    }
+
+    .cta-section {
+        padding: 1.5rem;
+    }
+
+    .cta-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .cta-section li {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,121 @@
+/* Footer.css */
+
+.footer {
+  background: linear-gradient(135deg, #00bcd4, #80deea);
+  color: white;
+  padding: 4rem 2rem 2rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem;
+  text-align: center;
+}
+
+.footer h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.footer p, .footer a {
+  font-size: 1rem;
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #ffeb3b;
+  transition: 0.3s ease;
+}
+
+/* Info Section */
+.footer-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Newsletter Section */
+.newsletter {
+  flex: 1;
+  min-width: 250px;
+}
+
+.newsletter input[type="email"] {
+  width: 80%;
+  padding: 0.7rem;
+  margin: 1rem 0;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.subscribe-btn {
+  padding: 0.7rem 2rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s ease;
+}
+
+.subscribe-btn:hover {
+  background: linear-gradient(90deg, #7873f5, #ff6ec4);
+  box-shadow: 0 0 20px rgba(120, 115, 245, 0.7);
+  transform: scale(1.05);
+}
+
+/* Quick Links */
+.quick-links {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Social Media Links */
+.social-links {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.social-links a {
+  color: white;
+  transition: 0.4s ease;
+}
+
+.social-links a:hover {
+  color: #ffeb3b;
+  transform: scale(1.2);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter input[type="email"] {
+    width: 100%;
+  }
+}

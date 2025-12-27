@@ -1,0 +1,65 @@
+/* Reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Page Styling */
+body, html {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* Container for the services page */
+.services-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading for the page */
+.services-page h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #00bcd4; /* Teal color for the main title */
+}
+
+/* Individual service section */
+.service {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.service:hover {
+  transform: scale(1.02); /* Slight hover effect to make the card interactive */
+}
+
+/* Heading for each service */
+.service h2 {
+  color: #00bcd4;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Paragraph for each service description */
+.service p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Footer styling */
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1rem;
+  padding: 1rem;
+  background-color: #00bcd4;
+  color: white;
+}

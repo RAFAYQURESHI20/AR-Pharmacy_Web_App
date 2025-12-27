@@ -1,0 +1,149 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* General Page Styling */
+  body, html {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+  }
+  
+  /* Container for the upload prescription page */
+  .upload-prescription {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Heading */
+  .upload-prescription h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #00bcd4; /* Teal color for the title */
+  }
+  
+  /* Introduction text */
+  .intro-text {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+  
+  /* Form Container */
+  .upload-container {
+    background-color: #ffffff;
+    padding: 2rem 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+  }
+  
+  /* Form Labels */
+  .form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  /* Input Fields and Textarea */
+  .upload-container input,
+  .upload-container textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .upload-container input:focus,
+  .upload-container textarea:focus {
+    border-color: #00bcd4;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.3);
+  }
+  
+  /* File Input */
+  .upload-container input[type="file"] {
+    border: none;
+    padding: 0.75rem;
+    background-color: #f4f4f4;
+    margin-bottom: 1rem;
+  }
+  
+  /* Submit Button */
+  .submit-button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #00bcd4;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #0097a7;
+    transform: translateY(-2px);
+  }
+  
+  .submit-button:active {
+    transform: scale(0.98);
+  }
+  
+  /* Message Display after submission */
+  .upload-message {
+    text-align: center;
+    font-size: 1rem;
+    color: #28a745;
+    margin-top: 1rem;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    background-color: #e0f7fa;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+    margin-top: 2rem;
+  }
+  
+  .contact-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-section p {
+    font-size: 1.1rem;
+    color: #333;
+  }
+  
+  /* Responsive for mobile */
+  @media (max-width: 500px) {
+    .upload-prescription {
+      padding: 1.5rem;
+    }
+  
+    .upload-container {
+      padding: 1.5rem;
+    }
+  
+    .submit-button {
+      padding: 1rem;
+    }
+  }
+  

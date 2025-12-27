@@ -1,0 +1,144 @@
+/* Container: full page center with gradient background */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00bcd4, #80deea);
+  padding: 20px;
+}
+
+/* Form Box */
+.auth-form {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo */
+.auth-logo {
+  width: 90px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+}
+
+/* Heading */
+.auth-form h2 {
+  margin-bottom: 25px;
+  color: #00bcd4;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Input fields */
+.auth-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.auth-form input:focus {
+  border-color: #00bcd4;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 188, 212, 0.5);
+}
+
+/* Regular Login Button */
+.auth-form button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button[type="submit"]:hover {
+  background-color: #0097a7;
+}
+
+/* Google Login Button */
+.google-login-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: white;
+  color: #555;
+  border: 1px solid #ccc;
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.google-login-button:hover {
+  background-color: #f1f1f1;
+  transform: scale(1.02);
+}
+
+/* Google Icon */
+.google-icon {
+  font-size: 22px;
+}
+
+/* Signup Text */
+.auth-form p {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Signup link */
+.signup-link {
+  color: #00bcd4;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for mobile */
+@media (max-width: 400px) {
+  .auth-form {
+    padding: 30px 20px;
+  }
+
+  .auth-form h2 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,157 @@
+/* Basic reset for margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body and background styles */
+  body, html {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f4f8; /* Light background for the page */
+    color: #333; /* Text color */
+  }
+  
+  /* Page layout */
+  .contact-us-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Heading style */
+  .contact-us-page h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #00bcd4; /* Teal heading */
+  }
+  
+  /* Introduction section */
+  .contact-intro {
+    font-size: 1.2rem;
+    color: #555;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  /* Contact Form */
+  .contact-form {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+  }
+  
+  .contact-form h2 {
+    font-size: 1.8rem;
+    color: #00bcd4; /* Teal heading */
+    margin-bottom: 1.5rem;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border-color: #00bcd4;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.3);
+  }
+  
+  .contact-form button {
+    background-color: #00bcd4;
+    color: white;
+    padding: 1rem;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    background-color: #80deea; /* Lighter blue on hover */
+  }
+  
+  .contact-form button:active {
+    transform: scale(0.98);
+  }
+  
+  /* Contact Details Section */
+  .contact-details {
+    margin-bottom: 2rem;
+  }
+  
+  .contact-details h2 {
+    font-size: 1.8rem;
+    color: #00bcd4; /* Teal heading */
+    margin-bottom: 1rem;
+  }
+  
+  .contact-details p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .contact-details strong {
+    font-weight: 600;
+  }
+  
+  /* Connect With Us Section */
+  .connect-with-us {
+    margin-bottom: 2rem;
+  }
+  
+  .connect-with-us h2 {
+    font-size: 1.8rem;
+    color: #00bcd4; /* Teal heading */
+    margin-bottom: 1rem;
+  }
+  
+  .connect-with-us p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+    text-align: center;
+  }
+  
+  .social-icons {
+    text-align: center;
+  }
+  
+  .social-icons a {
+    margin: 0 1rem;
+  }
+  
+  .social-icons img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+  
+  .social-icons img:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Footer styling */
+  footer {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1rem;
+    padding: 1rem;
+    background-color: #00bcd4;
+    color: white;
+  }
+  
